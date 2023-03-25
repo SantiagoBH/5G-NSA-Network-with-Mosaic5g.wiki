@@ -6,6 +6,6 @@ First clone the repository mosaic 5g.
 cd mosaic5g/
 </code></pre>
 
-It is necesarry to install the database of a 4g network, to facilitate the installation and deployment procedure, we make use of docker for the HSS.
+It is necesarry to install Docker and Cassandra, to facilitate the installation and deployment procedure for the HSS (Home Subscriber Server).
 
 1. [Preliminaries](https://github.com/SantiagoBH/Red-5G-NSA/wiki/Preliminaries)
