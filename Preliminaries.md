@@ -1,6 +1,5 @@
 # Install cassaandra DB
-<pre><code>
-sudo snap install docker
+<pre><code>sudo snap install docker
 docker ps    # Check Docker status, see comment below
 docker run --name cassandra-docker -d -e CASSANDRA_CLUSTER_NAME="OAI HSS Cluster" \
       -e CASSANDRA_ENDPOINT_SNITCH=GossipingPropertyFileSnitch \
