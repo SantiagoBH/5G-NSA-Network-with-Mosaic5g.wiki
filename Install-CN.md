@@ -20,6 +20,9 @@ sudo oai-hss.init   # Start OAI-HSS.
 We're going to configure file HSS, it is necesarry to verifycheck if the `Identity` is matching `"<hostname>.openair5G.eur"`
 <pre><code>sudo gedit $(oai-hss.conf-get)</code></pre>
 
+The `hss_rel14` file have the next information:
+
+
 
 
 
