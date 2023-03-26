@@ -613,3 +613,13 @@ SPGW-U =
 
 </p>
 </details>
+
+## Start CN
+If everything is configured correctly, HSS, MME and SPGW can be launched with a single command:
+
+```python
+sudo oai-hss    
+sudo oai-mme    
+sudo oai-spgwc  
+sudo oai-spgwu  
+```
