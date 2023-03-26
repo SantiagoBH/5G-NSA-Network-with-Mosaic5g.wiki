@@ -16,5 +16,5 @@ cqlsh --file ./oai_db.cql 172.17.0.2     # Install the oai_db database
 exit
 docker start cassandra-docker            # start the container</code></pre>
 
-* The cassandra status and IP address (172.17.0.2)
-* The container must be started every time the computer starts
+* The cassandra status and IP address (172.17.0.2).
+* The container must be started every time the computer starts.
