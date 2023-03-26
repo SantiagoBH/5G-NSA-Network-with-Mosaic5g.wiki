@@ -1,3 +1,5 @@
+It is necesarry to install Docker and Cassandra, to facilitate the installation and deployment procedure for the HSS (Home Subscriber Server).
+
 # Install docker
 <pre><code>sudo snap install docker   
 sudo groupadd docker       
