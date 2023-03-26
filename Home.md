@@ -11,4 +11,4 @@ cd mosaic5g/
 </code></pre>
 
 1. [Preliminaries](https://github.com/SantiagoBH/Red-5G-NSA/wiki/Preliminaries)
-1. [Install and Build CN](https://github.com/SantiagoBH/Red-5G-NSA-With-Mosaic5g/wiki/Install-CN)
+1. [Install and Build CN](https://github.com/SantiagoBH/Red-5G-NSA-With-Mosaic5g/wiki/Install-and-Build-CN)
