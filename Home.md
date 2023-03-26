@@ -1,6 +1,6 @@
 Welcome to the Red-5G-NSA-With-Mosaic5g wiki!
 
-Reference: [https://gitlab.eurecom.fr/mosaic5g/mosaic5g](https://gitlab.eurecom.fr/mosaic5g/mosaic5g)
+Reference: [https://gitlab.eurecom.fr/mosaic5g/mosaic5g/-/wikis/tutorials](https://gitlab.eurecom.fr/mosaic5g/mosaic5g/-/wikis/tutorials)
 
 The next figure shows the architecture of the network to be implemented.
 
