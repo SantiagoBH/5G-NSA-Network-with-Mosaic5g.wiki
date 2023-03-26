@@ -625,7 +625,19 @@ Moreover, It must be verified that the Firewall is activated, since if it is dea
 ```python
 sudo ufw enable 
 sudo ufw status
+```
 
+## Add a UE
+There are a number of commands in oai-hss to manage the Cassandra DB.
+```python
+oai-hss.help
+oai-hss.add-users -h
+oai-hss.dump-users -h
+```
+
+In order to add/modify the 10 default users and update their APN.
+```python
+oai-hss.add-users -I208950000000001-208950000000010 -a oai.openair5G.eur
 ```
 
 ## Start CN
