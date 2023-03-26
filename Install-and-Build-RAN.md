@@ -337,3 +337,6 @@ THREAD_STRUCT = (
 
 </p>
 </details>
+
+it might be beneficial to set `parallel_config` under `THREAD_STRUCT` to `PARALLEL_SINGLE_THREAD`.
+Change the `max_rxgain` in the RUs to 110 and assure that the controller `FLEXRAN_ENABLED` is disabled for the moment.
