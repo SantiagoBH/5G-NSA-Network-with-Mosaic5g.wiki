@@ -1,11 +1,11 @@
-Welcome to the Red-5G-NSA wiki!
+The next figure shows the architecture of the network to be implemented.
+
+![image](https://user-images.githubusercontent.com/47339991/227792764-25783443-c681-4ee4-bbad-b5516e35ba4f.png)
 
 First clone the repository mosaic 5g.
 
 <pre><code>git clone http://gitlab.eurecom.fr/mosaic5g/mosaic5g.git
 cd mosaic5g/
 </code></pre>
-
-It is necesarry to install Docker and Cassandra, to facilitate the installation and deployment procedure for the HSS (Home Subscriber Server).
 
 1. [Preliminaries](https://github.com/SantiagoBH/Red-5G-NSA/wiki/Preliminaries)
