@@ -8,7 +8,7 @@ sudo adduser $USER docker
 reboot
 ```
 
-# Install cassaandra DB
+# Install cassandra DB
 ```python
 cd mosaic5g/
 docker ps    
