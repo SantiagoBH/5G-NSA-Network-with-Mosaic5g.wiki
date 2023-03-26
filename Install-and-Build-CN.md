@@ -620,6 +620,8 @@ SPGW-U =
 </p>
 </details>
 
+Moreover, It must be verified that the Firewall is activated, since if it is deactivated, it can generate an error when trying to access the internet from the mobile device.
+
 ## Start CN
 If everything is configured correctly, HSS, MME and SPGW can be launched with a single command:
 
