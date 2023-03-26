@@ -247,7 +247,7 @@ sudo oai-spgwc.init
 sudo oai-spgwu.init
 ```
 
-We're going to configure file `spgwc.conf` and `spgwu.conf`, check the networking configuration in `INTERFACES`. Also, in the `spgwc.conf` file is necessary to change the DNS to that of your service provider, to know your DNS use the command `nmcli dev show | grep DNS`.
+We're going to configure file `spgwc.conf` and `spgwu.conf`, check the networking configuration in `INTERFACES`. Also, in the `spgwc.conf` file is necessary to change the DNS to that of your service provider, to know your DNS use the command `nmcli dev show | grep DNS`. Moreover, in `spgwu.conf` file in the `SGi` section, in the `INTERFACE_NAME` subpoint, you must enter the name of the interface that is being used to connect to the Internet, to know the name of the interface use the command `ifconfig`.
 
 ```python
 sudo gedit $(sudo oai-spgwc.conf-get)
