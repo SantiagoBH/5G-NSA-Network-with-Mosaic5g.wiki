@@ -1,5 +1,5 @@
 ## Description
-For the operation of the mobile network, it is necessary to have programmable USIM cards and a smart card reader/writer from the Sysmocom company, as well as the EMV Smart Card Reader-Writer HX-N99 for SIM cards.
+For the operation of the mobile network, it is necessary to have programmable USIM cards and a smart card reader/writer from the Sysmocom company, as well as the EMV Smart Card Reader-Writer HX-N99 for SIM cards. The sysmoISIM SJA2 is a programmable SIM card product offered by Sysmocom. It is an ISIM (IP Multimedia Services Identity Module) card that complies with 3GPP and ETSI standards. The card is designed to provide secure access to IP multimedia services, such as video calls, multimedia messaging, and mobile internet access. The card is also compatible with various mobile network technologies, such as 2G, 3G, 4G, and 5G networks. It can be used in various applications, such as smartphones, tablets, and other mobile devices.
 
 ## Install Dependencies
 ```python
