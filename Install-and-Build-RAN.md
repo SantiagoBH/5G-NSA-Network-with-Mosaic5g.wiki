@@ -339,7 +339,7 @@ THREAD_STRUCT = (
 </details>
 
 it might be beneficial to set `parallel_config` under `THREAD_STRUCT` to `PARALLEL_SINGLE_THREAD`.
-Change the `max_rxgain` in the RUs to 110 and assure that the controller `FLEXRAN_ENABLED` is yes.
+Change the `max_rxgain` in the RUs to 110.
 
 ## Install FlexRAN
 FlexRAN is an open-source platform that provides a reference implementation of a radio access network (RAN) baseband for cellular systems. It is a network function virtualization (NFV) software solution that enables mobile network operators to deploy more flexible, scalable, and cost-efficient networks. The platform is designed to support 4G and 5G networks and can run on common hardware, making its implementation more accessible and cost-effective. Additionally, FlexRAN is highly configurable and offers a wide range of features, making it suitable for a variety of use cases.
@@ -348,8 +348,8 @@ cd mosaic5g/
 sudo ./build_m5g -F
 sudo snap connect flexran:log-observe
 sudo snap connect flexran:process-control
-
 ```
+Assure that the controller `FLEXRAN_ENABLED` is yes.
 
 ## Start RAN
 ```python
