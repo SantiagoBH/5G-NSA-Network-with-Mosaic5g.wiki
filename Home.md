@@ -1,4 +1,4 @@
-Welcome to the Red-5G-NSA-With-Mosaic5g wiki!
+Welcome to the 5G-NSA-Network-with-Mosaic5g wiki!
 
 Reference: [https://gitlab.eurecom.fr/mosaic5g/mosaic5g/-/wikis/tutorials](https://gitlab.eurecom.fr/mosaic5g/mosaic5g/-/wikis/tutorials)
 
