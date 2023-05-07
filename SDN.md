@@ -24,12 +24,7 @@ After running the `drone`, we go to our browser and type localhost:8088 and to o
 curl -X GET http://127.0.0.1:9999/stats | jq .
 ```
 
-To specifically view the frequencies, band, and bandwidths of the network, you must execute the following command.
-```python
-curl localhost:9999/stats | jq .eNB_config[0].eNB.cellConfig[0]
-```
-
-To modify any parameter of the Flexran stats, it is necessary to create .json files. In this case, 4 different configurations were created.
+To modify any parameter of the Flexran stats, it is necessary to create .json files. In this case, 4 different configurations were created, which are located inside the Flexran folder.
 
 <details><summary>configCell.json</summary>
 <p>
@@ -119,11 +114,27 @@ To modify any parameter of the Flexran stats, it is necessary to create .json fi
 
 To modify the uplink and downlink bandwidths, operating frequency, and band.
 ```python
+cd mosaic5g/flexran/
+curl localhost:9999/stats | jq .eNB_config[0].eNB.cellConfig[0]
 curl -X POST http://127.0.0.1:9999/conf/enb/-1 --data-binary "@configCell.json"
 ```
 
 To add an MCC (Mobile Country Code) and MNC (Mobile Network Code).
 ```python
+cd mosaic5g/flexran/
 curl localhost:9999/stats | jq .eNB_config[0].eNB.cellConfig[0].plmnId
 curl -X POST localhost:9999/plmn/enb --data-binary @plmn.json
+```
+
+To perform network slicing, it is necessary to modify the number of Resource Block Groups (RBG), which range from 1 to 16 RBG. They were modified in ID:0, the resource blocks between 12-16 RBG, and in ID:1, the resource blocks between 1-11 RBG.
+```python
+cd mosaic5g/flexran/
+curl localhost:9999/stats | jq .eNB_config[0].eNB.cellConfig[0].sliceConfig 
+curl -X POST http://127.0.0.1:9999/slice/enb/-1 --data-binary "@slice.json"
+```
+
+Finally, to assign an ID to a UE, the following command was used.
+```python
+cd mosaic5g/flexran/
+curl -X POST http://127.0.0.1:9999/ue_slice_assoc/enb/-1 --data-binary "@UEconfig.json"
 ```
