@@ -5,8 +5,125 @@ Software-Defined Networking (SDN). It is an approach to networking in which the 
 # Drone
 The drone application is a web server that can show the status of the RAN graphically in a web browser.
 ```python
-cd mosaic5g/store/sdk/frontend/drone/
+cd mosaic5g
+wget https://gitlab.eurecom.fr/mosaic5g/store/-/archive/develop/store-develop.zip
+unzip store-develop.zip -d store
+cd store/sdk/frontend/drone/
+python drone.py --port=8088 --address=127.0.0.1
+
+
+
+wget https://gitlab.eurecom.fr/mosaic5g/store/-/archive/develop/store-develop.zip?path=sdk/frontend/drone
+unzip store-develop.zip -d frontend/drone
+cd store-develop/sdk
 python drone.py --port=8088 --address=127.0.0.1
 ```
 
-After running the `drone`, we go to our browser and type localhost:8088.
+After running the `drone`, we go to our browser and type localhost:8088 and to open the statistics of Flexran, it is necessary to access `localhost:9999/stats`. To view the statistics from the Ubuntu terminal, you must use the following command:
+```python
+curl -X GET http://127.0.0.1:9999/stats | jq .
+```
+
+To specifically view the frequencies, band, and bandwidths of the network, you must execute the following command.
+```python
+curl localhost:9999/stats | jq .eNB_config[0].eNB.cellConfig[0]
+```
+
+To modify any parameter of the Flexran stats, it is necessary to create .json files. In this case, 4 different configurations were created.
+
+<details><summary>configCell.json</summary>
+<p>
+
+```
+{
+    "dlBandwidth": 25,
+    "ulBandwidth": 25,
+    "dlFreq": 2650,
+    "ulFreq": 2530,
+    "eutraBand": 7
+}
+```
+</p>
+</details>
+
+<details><summary>plmn.json</summary>
+<p>
+
+```
+{
+    "plmnId": [
+        {
+            "mcc": 208,
+            "mnc": 95,
+            "mncLength": 2
+        },
+        {
+            "mcc": 208,
+            "mnc": 94,
+            "mncLength": 2
+        }
+    ]
+}
+```
+</p>
+</details>
+
+<details><summary>slice.json</summary>
+<p>
+
+```
+{
+    "dl": {
+        "algorithm": "Static",
+        "slices": [
+            {
+                "id": 0,
+                "scheduler": "round_robin_dl",
+                "static": {
+                    "posLow": 12,
+                    "posHigh": 16
+                }
+            },
+            {
+                "id": 2,
+                "static": {
+                    "posLow": 1,
+                    "posHigh": 11
+                }
+            }
+        ]
+    },
+    "ul": {
+        "algorithm": "None"
+    }
+}
+```
+</p>
+</details>
+
+<details><summary>UEconfig.json</summary>
+<p>
+
+```
+{
+    "ueConfig": [
+        {
+            "imsi": 208950000000001,
+            "dlSliceId": 2,
+        }
+    ]
+}
+```
+</p>
+</details>
+
+To modify the uplink and downlink bandwidths, operating frequency, and band.
+```python
+curl -X POST http://127.0.0.1:9999/conf/enb/-1 --data-binary "@configCell.json"
+```
+
+To add an MCC (Mobile Country Code) and MNC (Mobile Network Code).
+```python
+curl localhost:9999/stats | jq .eNB_config[0].eNB.cellConfig[0].plmnId
+curl -X POST localhost:9999/plmn/enb --data-binary @plmn.json
+```
