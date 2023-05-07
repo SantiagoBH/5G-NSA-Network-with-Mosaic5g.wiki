@@ -356,3 +356,5 @@ Assure that the controller `FLEXRAN_ENABLED` is yes.
 sudo flexran
 sudo oai-ran.enb 
 ```
+
+To open the statistics of Flexran, it is necessary to access localhost:9999/stats.
