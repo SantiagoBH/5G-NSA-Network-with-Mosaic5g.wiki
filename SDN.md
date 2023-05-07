@@ -19,6 +19,14 @@ cd store-develop/sdk
 python drone.py --port=8088 --address=127.0.0.1
 ```
 
+## Measure DL y UL
+```python
+cd mosaic5g/store/sdk/
+python mac_rate_app.py --op-mode=sdk
+```
+
+## SDN
+
 After running the `drone`, we go to our browser and type localhost:8088 and to open the statistics of Flexran, it is necessary to access `localhost:9999/stats`. To view the statistics from the Ubuntu terminal, you must use the following command:
 ```python
 curl -X GET http://127.0.0.1:9999/stats | jq .
