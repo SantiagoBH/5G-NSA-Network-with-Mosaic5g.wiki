@@ -17,4 +17,4 @@ cd mosaic5g/
 3. [Install and build RAN](https://github.com/SantiagoBH/Red-5G-NSA-With-Mosaic5g/wiki/Install-and-Build-RAN)
 4. [Programming of SIM cards sysmoUSIM SJS1](https://github.com/SantiagoBH/Red-5G-NSA-With-Mosaic5g/wiki/Programming-of-SIM-cards-sysmoUSIM-SJS1)
 5. [Programming of SIM cards sysmoISIM SJA2](https://github.com/SantiagoBH/Red-5G-NSA-With-Mosaic5g/wiki/Programming-of-SIM-cards-sysmoISIM-SJA2)
- 
+6. [SDN](https://github.com/SantiagoBH/5G-NSA-Network-with-Mosaic5g/wiki/SDN)
