@@ -14,7 +14,7 @@ python drone.py --port=8088 --address=127.0.0.1
 
 ## Measure DL y UL
 ```python
-cd mosaic5g/store/sdk/
+cd mosaic5g/store-develop/sdk
 python mac_rate_app.py --op-mode=sdk
 ```
 
