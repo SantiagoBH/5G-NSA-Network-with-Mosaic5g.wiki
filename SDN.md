@@ -7,15 +7,8 @@ The drone application is a web server that can show the status of the RAN graphi
 ```python
 cd mosaic5g
 wget https://gitlab.eurecom.fr/mosaic5g/store/-/archive/develop/store-develop.zip
-unzip store-develop.zip -d store
-cd store/sdk/frontend/drone/
-python drone.py --port=8088 --address=127.0.0.1
-
-
-
-wget https://gitlab.eurecom.fr/mosaic5g/store/-/archive/develop/store-develop.zip?path=sdk/frontend/drone
-unzip store-develop.zip -d frontend/drone
-cd store-develop/sdk
+unzip store-develop.zip
+cd store-develop/sdk/frontend/drone/
 python drone.py --port=8088 --address=127.0.0.1
 ```
 
