@@ -353,8 +353,8 @@ Assure that the controller `FLEXRAN_ENABLED` is yes.
 
 ## Start RAN
 ```python
-sudo flexran
 sudo oai-ran.enb 
+sudo flexran
 ```
 
 To open the statistics of Flexran, it is necessary to access localhost:9999/stats.
